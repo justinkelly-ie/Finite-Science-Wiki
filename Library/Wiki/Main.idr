@@ -9,13 +9,13 @@ import Wiki.ScienceAuditSpec
 main : IO ()
 main = do
   putStrLn "========================================================"
-  putStrLn "  FINITE-SCIENCE STERLING & AUDIT OVERVIEW WIKI SUITE   "
+  putStrLn "  FINITE-SCIENCE LAYER 4 FACADE & INTERFACE WIKI SUITE  "
   putStrLn "========================================================"
-  putStrLn "  [ScienceSterlingSpec] All Finite-Science Sterling records & probe QTT 0 theorems verified."
-  if checkScienceAuditSuite
+  putStrLn "  [ScienceSterlingSpec] Layer 4 facade QTT 0 Sterling composition verified."
+  if checkScienceFacadeSuite
     then do
-      putStrLn "  [ScienceAuditSpec]    Chromo/SR geometry, seed conservation & tag-free round-trip verified."
-      putStrLn "✨ ALL FINITE-SCIENCE SPECIFICATIONS & STERLING AUDITS PASSED ✨"
+      putStrLn "  [ScienceAuditSpec]    Cross-layer facade integration smoke check verified."
+      putStrLn "✨ ALL FINITE-SCIENCE INTERFACE FACADE CHECKS PASSED ✨"
     else do
       putStrLn "❌ FINITE-SCIENCE WIKI SUITE FAILED"
       exitFailure

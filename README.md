@@ -1,11 +1,11 @@
 # Finite-Science-Wiki
 
-**Literate Idris 2 specifications and `QTT 0` proofs for [`Finite-Science`](../Finite-Science).**
+**Layer 4 architecture overview, Sterling facade verification, and per-library test index for [`Finite-Science`](../Finite-Science).**
 
 ## Pages
 
-- [`ScienceSterlingSpec.md`](Library/Wiki/ScienceSterlingSpec.md) — Overview of `Finite-Science` and full Sterling Definition Audit across all 9 top-of-stack telemetry, parity, and audit records.
-- [`ScienceAuditSpec.md`](Library/Wiki/ScienceAuditSpec.md) — Literate walkthrough and `QTT 0 Refl` + runtime verification of Audits 1–9 (`Space n == PureMultiset` parity, `Proportion` discrete deflection symmetry, `TopologicalRelic` attractors, and Chromogeometry / Special Relativity).
+- [`ScienceSterlingSpec.md`](Library/Wiki/ScienceSterlingSpec.md) — Layer 4 facade status and `QTT 0` composition check over `FinSc-Box`, `FinSc-Space`, and `FinSc-Lens`.
+- [`ScienceAuditSpec.md`](Library/Wiki/ScienceAuditSpec.md) — Per-library verification ownership map (`FinSc-Box-Wiki`, `FinSc-Space-Wiki`, `FinSc-Lens-Wiki`) and cross-layer facade smoke check.
 
 ## Building & Running
 
