@@ -48,9 +48,12 @@ checkScienceAuditSuite =
   let (boostOk, _) = check9BRed
       dpA = seedBoundDipole (spaceBasis {n = 2}) [4, 5] [4, 6] 10
       dpB = seedBoundDipole (pureMSetBasis 2)     [4, 5] [4, 6] 10
+      eaA = MkEndAudit dpA 400 True True True 0
       (stA1, _) = stepDynamicsWith (spaceBasis {n = 2}) (canonDynamicsParams ModeLinear) dpA
   in check9BBlue &&
      boostOk &&
+     isValidEndAudit eaA &&
+     isJust (toSubsetBy isValidEndAudit eaA) &&
      spreadLawHolds blueMetric (vec2Box 3 1) (vec2Box 1 4) &&
      (stateQuadrance dpA == 400) &&
      (statePolarityNet stA1 + stateFluxNet stA1 == 0) &&

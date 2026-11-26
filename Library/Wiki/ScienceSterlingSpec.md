@@ -22,8 +22,8 @@ Following *Rebuilding Pure Mathematics*, each named `data` or `record` type in `
 
 | Type | Module & Definition | Sterling? | Recognition, Equality & Rationale |
 | :--- | :--- | :--- | :--- |
-| `StepTel` | `FiniteScience.Lab` — `(stQuad : BoxInt, stWork : Nat, stBalOk : Bool)` | **Yes** | Finite product over `BoxInt`, `Nat`, `Bool`; componentwise `Eq StepTel` & `Show`. |
-| `EndAudit k` | `FiniteScience.Lab` — `(eaState : EvolutionState k, eaQuad, eaAntiOk, eaSymOk, eaBalOk, eaNetSum)` | **Yes** | Sterling whenever `Ord k`; delegates state recognition to `isCanonicalEvolutionState` and compares all fields in `Eq (EndAudit k)`. |
+| `StepTel` | `FiniteScience.Lab` — `(stQuad : BoxInt, stWork : Nat, stBalOk : Bool)` | **Yes** | **Recognition:** `isValidStepTel` (`stQuad >= 0 && stBalOk`). **Equality:** `Eq StepTel` & `Show`. |
+| `EndAudit k` | `FiniteScience.Lab` — `(eaState : EvolutionState k, eaQuad, eaAntiOk, eaSymOk, eaBalOk, eaNetSum)` | **Yes** | **Recognition:** `isValidEndAudit` (`isCanonicalEvolutionState`, `eaQuad == stateQuadrance eaState`, symmetry/balance/neutrality flags). **Equality:** `Eq (EndAudit k)`. |
 | `LoadCoreMetrics` | `FiniteScience.LoadAudits` — aggregated `BoxInt`, `Nat`, `Bool`, and `FinSc-Lens` report bundle | **Yes** | Finite product of Sterling types; componentwise `Eq LoadCoreMetrics` & `Show`. |
 | `ModeParityReport` | `FiniteScience.LoadAudits` — `(mpParityOk, mpFlagsOk, mpWorkA, mpWorkB)` | **Yes** | Finite product over `Bool` and `Nat`; structural `Eq ModeParityReport` & `Show`. |
 | `ParitySuiteReport` | `FiniteScience.LoadAudits` — `(psSpr, psBal, psPac : ModeParityReport)` | **Yes** | Triple of Sterling `ModeParityReport`s; structural `Eq ParitySuiteReport` & `Show`. |
@@ -52,6 +52,7 @@ public export
        pws   = MkPacedWorkStats 5 3 2
        e3r   = MkEmergent3DReport 3 6 er er er True True
    in (tel == tel) &&
+      isValidStepTel tel &&
       (ea == ea) &&
       (lcm == lcm) &&
       (psr == psr) &&
