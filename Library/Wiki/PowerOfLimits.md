@@ -281,7 +281,7 @@ Over `Box BoxInt (Space n)` (the free polynomial ring $\mathbb{Z}[x_0, \dots, x_
 - **Three-Fold Chromogeometric Quadrea Theorem (`Affine`):** `prfThreeFoldQuadreaUniversal` proves $A_{\text{Blue}} = -A_{\text{Red}} = -A_{\text{Green}}$ over $\mathbb{Z}[x_1, y_1, x_2, y_2]$ under `blueMetric`, `redMetric`, and `greenMetric2`.
 - **Universal Spread, Cross & Triple-Spread Laws (`Projective`):** `prfSpreadAndCrossLawUniversal` proves the Spread and Cross Laws over $\mathbb{Z}[g_{11}, g_{12}, g_{22}]$ for arbitrary symmetric bilinear metrics, while `prfTripleSpreadBlueAndRedUniversal` proves the Triple-Spread Law simultaneously in Blue (Euclidean) and Red (Minkowski velocity addition) geometries over $\mathbb{Z}[u, v]$.
 - **Metric Frames & `2 × 2` Dihedrons (`Projective`):** `frameActionMaxel3` parameterizes `SO(3; Q)` (`blueMetric`) and `SO(1,2; Q)` (`redMetric`) directly over `Maxel`, alongside Wigner–Thomas precession (`prfWignerThomasPrecession`), 5-way `CausalLorentzType`, `2 × 2` `dihedron2` as a special case (`prfDihedronMaxel2IsoAndNilpotent`), and `D (x) D` quaternion `AntisymForm` units via `kroneckerMaxel` (`prfQuaternionFromDihedronTensor`).
-- **Intrinsic Regge Curvature (`Affine`):** `gramFromQuadrances3` and `detSymMaxel3` compute exact 3×3 vertex curvature (`> 0` spherical, `0` flat, `< 0` saddle) directly from edge quadrances.
+- **Intrinsic Regge Curvature (`Affine`):** `gramFromEdgeQuadrances` and `detSymMaxel3` compute exact 3×3 vertex curvature (`> 0` spherical, `0` flat, `< 0` saddle) directly from edge-quadrance `SymForm` `Maxel`s.
 
 ### 6.2 Blind `c = 1` Local Evolution & `ClosedBox` (`FinScSpace.Dynamics`)
 
