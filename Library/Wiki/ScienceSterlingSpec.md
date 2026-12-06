@@ -26,7 +26,7 @@ public export
 0 prfScienceFacadeSterling :
   (let pOk   = MkProportion 1 2
        hSpec = MkHorizonSpec (BoundedTime 2) 0 2
-       tel   = MkStepTel 400 4 True
+       tel   = (400, 4, True)
    in isValidProportion pOk &&
       isValidDynamicsParams (canonDynamicsParams ModeLinear) &&
       isValidHorizonSpec hSpec &&
