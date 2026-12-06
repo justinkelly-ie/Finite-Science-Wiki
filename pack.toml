@@ -1,24 +1,24 @@
 [package]
-name = "Finite-Science-Wiki"
+name = "finite-science-wiki"
 version = "0.1.0"
-ipkg = "Finite-Science-Wiki.ipkg"
+ipkg = "finite-science-wiki.ipkg"
 
-[custom.all.FinSc-Box]
+[custom.all.finsc-box]
 type = "local"
 path = "../FinSc-Box"
-ipkg = "FinSc-Box.ipkg"
+ipkg = "finsc-box.ipkg"
 
-[custom.all.FinSc-Space]
+[custom.all.finsc-space]
 type = "local"
 path = "../FinSc-Space"
-ipkg = "FinSc-Space.ipkg"
+ipkg = "finsc-space.ipkg"
 
-[custom.all.FinSc-Lens]
+[custom.all.finsc-lens]
 type = "local"
 path = "../FinSc-Lens"
-ipkg = "FinSc-Lens.ipkg"
+ipkg = "finsc-lens.ipkg"
 
-[custom.all.Finite-Science]
+[custom.all.finite-science]
 type = "local"
 path = "../Finite-Science"
-ipkg = "Finite-Science.ipkg"
+ipkg = "finite-science.ipkg"

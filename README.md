@@ -1,3 +1,7 @@
+---
+title: Finite-Science-Wiki README
+---
+
 # Finite-Science-Wiki
 
 **Layer 4 architecture overview, Sterling facade verification, and per-library test index for [`Finite-Science`](../Finite-Science).**
@@ -11,7 +15,7 @@
 
 ```bash
 cd Finite-Science-Wiki
-idris2 --build Finite-Science-Wiki.ipkg
+idris2 --build finite-science-wiki.ipkg
 ./build/exec/finite-science-wiki
 ```
 
