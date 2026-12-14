@@ -19,7 +19,7 @@ import FiniteScience
 
 ## Compile-Time `QTT 0` Facade Verification
 
-The check below confirms that importing `FiniteScience` alone exposes Layer 1 (`Box`, `toSubsetBy`), Layer 2 (`Proportion`, `DynamicsParams`), and Layer 3 (`HorizonSpec`, `StepTel`) cleanly with zero naming conflicts:
+The check below confirms that importing `FiniteScience` alone exposes Layer 1 (`Box`, `toSubsetBy`), Layer 2 (`Proportion`, `gohSubTicks`), and Layer 3 (`HorizonSpec`, `StepTel`) cleanly with zero naming conflicts:
 
 ```idris
 public export
@@ -28,7 +28,7 @@ public export
        hSpec = MkHorizonSpec (BoundedTime 2) 0 2
        tel   = (400, 4, True)
    in isValidProportion pOk &&
-      isValidDynamicsParams (canonDynamicsParams ModeLinear) &&
+      (gohSubTicks == 4) &&
       isValidHorizonSpec hSpec &&
       isValidStepTel tel &&
       isJust (toSubsetBy isValidHorizonSpec hSpec)) = True
