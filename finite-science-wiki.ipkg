@@ -8,6 +8,7 @@ depends = base >= 0.8.0
         , finsc-box
         , finsc-spacetime
         , finsc-lens
+        , finsc-physics
         , finite-science
 
 modules = Wiki.ScienceSterlingSpec

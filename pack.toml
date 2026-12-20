@@ -18,6 +18,11 @@ type = "local"
 path = "../FinSc-Lens"
 ipkg = "finsc-lens.ipkg"
 
+[custom.all.finsc-physics]
+type = "local"
+path = "../FinSc-Physics"
+ipkg = "finsc-physics.ipkg"
+
 [custom.all.finite-science]
 type = "local"
 path = "../Finite-Science"
