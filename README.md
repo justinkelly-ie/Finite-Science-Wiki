@@ -6,6 +6,8 @@ title: Finite-Science-Wiki README
 
 **Top-of-stack architecture overview, Sterling facade verification, and per-library test index for [`Finite-Science`](../Finite-Science).**
 
+> **Overview Essay:** [Arc I.1 — The Power of Limits](https://justinkelly-ie.github.io/2026/12/19/the-power-of-limits-sterling-definitions-and-qtt.html) · [Wiki & Proof Index](https://justinkelly-ie.github.io/wiki/)
+
 ## Pages
 
 - [`ScienceSterlingSpec.md`](Library/Wiki/ScienceSterlingSpec.md) — Facade status and `QTT 0` composition check over `FinSc-Box`, `FinSc-SpaceTime`, `FinSc-Lens`, and `FinSc-Physics`.

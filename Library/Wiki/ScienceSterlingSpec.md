@@ -1,6 +1,6 @@
 # Sterling Definitions in `Finite-Science`
 
-`Finite-Science` is the top-of-stack application and interface shell sitting above the four core libraries (`FinSc-Box -> FinSc-SpaceTime -> FinSc-Lens -> FinSc-Physics -> Finite-Science`, with optional Layer 5 `FinSc-Action-Dynamics`). All core multiset, geometry, dynamics, horizon, readout, `BlackBoxLab`, and physics law types live in Layers 1–4 and are verified by their respective `*-Wiki` suites (`FinSc-Box-Wiki`, `FinSc-SpaceTime-Wiki`, `FinSc-Lens-Wiki`, `FinSc-Physics-Wiki`), keeping `Finite-Science` free of extra ontology until an application interface introduces UI/session types.
+`Finite-Science` is the top-of-stack application and interface shell sitting above the four core libraries (`FinSc-Box -> FinSc-SpaceTime -> FinSc-Lens -> FinSc-Physics -> Finite-Science`, with optional Layer 5 `FinSc-Action-Dynamics`). All core multiset, geometry, dynamics, horizon, readout, linear `Universe` lab, and physics law types live in Layers 1–4 and are verified by their respective `*-Wiki` suites (`FinSc-Box-Wiki`, `FinSc-SpaceTime-Wiki`, `FinSc-Lens-Wiki`, `FinSc-Physics-Wiki`), keeping `Finite-Science` free of extra ontology until an application interface introduces UI/session types.
 
 ```idris
 module Wiki.ScienceSterlingSpec
